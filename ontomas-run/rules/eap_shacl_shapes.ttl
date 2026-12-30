@@ -1,0 +1,38 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix onto: <https://example.org/eap-onto#> .
+
+# STAGE_1: kiem trich dan va cau truc
+onto:QuoteShape a sh:NodeShape ; sh:targetClass onto:EvidenceSpan ;
+  sh:property [ sh:path onto:exactMatch ; sh:minCount 1 ; sh:hasValue true ; sh:message "Quote is not an exact substring of the essay" ] .
+onto:LinkShape a sh:NodeShape ; sh:targetClass onto:EvidenceSpan ;
+  sh:property [ sh:path onto:addressesPart ; sh:class onto:PromptPart ; sh:message "prompt_part_id does not exist in the prompt" ] .
+onto:EssaySubmissionStructureShape a sh:NodeShape ; sh:targetClass onto:EssaySubmission ;
+  sh:property [ sh:path onto:wordCount ; sh:minCount 1 ; sh:minInclusive 1 ] ;
+  sh:property [ sh:path onto:respondsTo ; sh:minCount 1 ; sh:class onto:ExamPrompt ] .
+
+# STAGE_3: 12 KU, chi kich hoat khi provisionalBand >= 7
+onto:KU_TR_01 a sh:NodeShape ; sh:targetClass onto:TRAssessment ; sh:message "At band 7+ every part of the prompt is addressed with evidence." ;
+  sh:or ( [ sh:path onto:provisionalBand ; sh:maxExclusive 7 ] [ sh:path onto:allPartsCovered ; sh:hasValue true ] ) .
+onto:KU_TR_02 a sh:NodeShape ; sh:targetClass onto:TRAssessment ; sh:message "At band 7+ a clear position is presented throughout." ;
+  sh:or ( [ sh:path onto:provisionalBand ; sh:maxExclusive 7 ] [ sh:path onto:stanceClear ; sh:hasValue true ] ) .
+onto:KU_TR_03 a sh:NodeShape ; sh:targetClass onto:TRAssessment ; sh:message "At band 7+ main ideas are extended (not a single unextended claim) and the essay is not under 250 words." ;
+  sh:or ( [ sh:path onto:provisionalBand ; sh:maxExclusive 7 ] [ sh:and ( [ sh:path onto:isUnextendedSingleClaim ; sh:hasValue false ] [ sh:path onto:wordCount ; sh:minInclusive 250 ] ) ] ) .
+onto:KU_CC_01 a sh:NodeShape ; sh:targetClass onto:CCAssessment ; sh:message "At band 7+ the essay has at least 3 paragraphs." ;
+  sh:or ( [ sh:path onto:provisionalBand ; sh:maxExclusive 7 ] [ sh:path onto:paragraphCount ; sh:minInclusive 3 ] ) .
+onto:KU_CC_02 a sh:NodeShape ; sh:targetClass onto:CCAssessment ; sh:message "At band 7+ cohesive devices are not mechanical or overused." ;
+  sh:or ( [ sh:path onto:provisionalBand ; sh:maxExclusive 7 ] [ sh:path onto:mechanicalLinkerFlag ; sh:hasValue false ] ) .
+onto:KU_CC_03 a sh:NodeShape ; sh:targetClass onto:CCAssessment ; sh:message "At band 7+ there are at least 2 verified spans showing progression or cohesion." ;
+  sh:or ( [ sh:path onto:provisionalBand ; sh:maxExclusive 7 ] [ sh:path onto:verifiedSpanCount ; sh:minInclusive 2 ] ) .
+onto:KU_LR_01 a sh:NodeShape ; sh:targetClass onto:LRAssessment ; sh:message "At band 7+ word choice and spelling errors are occasional, not dense." ;
+  sh:or ( [ sh:path onto:provisionalBand ; sh:maxExclusive 7 ] [ sh:path onto:denseLexicalErrorFlag ; sh:hasValue false ] ) .
+onto:KU_LR_02 a sh:NodeShape ; sh:targetClass onto:LRAssessment ; sh:message "At band 7+ there are at least 2 verified spans of precise or less common vocabulary." ;
+  sh:or ( [ sh:path onto:provisionalBand ; sh:maxExclusive 7 ] [ sh:path onto:verifiedSpanCount ; sh:minInclusive 2 ] ) .
+onto:KU_LR_03 a sh:NodeShape ; sh:targetClass onto:LRAssessment ; sh:message "At band 7+ vocabulary is not narrow and repetitive." ;
+  sh:or ( [ sh:path onto:provisionalBand ; sh:maxExclusive 7 ] [ sh:path onto:narrowRepetitiveLexisFlag ; sh:hasValue false ] ) .
+onto:KU_GRA_01 a sh:NodeShape ; sh:targetClass onto:GRAAssessment ; sh:message "At band 7+ grammatical errors are not frequent." ;
+  sh:or ( [ sh:path onto:provisionalBand ; sh:maxExclusive 7 ] [ sh:path onto:frequentGrammarErrorFlag ; sh:hasValue false ] ) .
+onto:KU_GRA_02 a sh:NodeShape ; sh:targetClass onto:GRAAssessment ; sh:message "At band 7+ there are at least 2 verified spans of accurate complex structures." ;
+  sh:or ( [ sh:path onto:provisionalBand ; sh:maxExclusive 7 ] [ sh:path onto:verifiedSpanCount ; sh:minInclusive 2 ] ) .
+onto:KU_GRA_03 a sh:NodeShape ; sh:targetClass onto:GRAAssessment ; sh:message "At band 7+ punctuation is generally controlled." ;
+  sh:or ( [ sh:path onto:provisionalBand ; sh:maxExclusive 7 ] [ sh:path onto:faultyPunctuationFlag ; sh:hasValue false ] ) .

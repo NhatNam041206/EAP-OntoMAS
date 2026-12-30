@@ -1,0 +1,128 @@
+{
+ "config_sha256": "620e71d51adb8714cf6ff3a660fc7f963a5dbe8bea01067a8ba3d1128ca24314",
+ "corpus_sha256": "8c7191d5234a11b248cc94e118a6e670bd8d233ef7df387735c12a4c6caf7351",
+ "locked_at": "2026-12-29T20:47:22+0700",
+ "note": "Chot truoc khi chay test, 2026-12-29, nam quyet dinh. Du lieu v1, mot nguoi cham, mat ngat doan: ket qua la tham do. Chi so chinh: RQ1 QWK band tong cua diem goc; RQ2 ty le trich dan sai; RQ3 AURC cua R1. So sanh: M3 voi tung he doi chung bang MixedLM tren abs_err nhu dac ta, bao cao rieng tung model va gop. Phu: MAE, do lech, diem hieu chinh, R2, R3 (muc 20%, thang r3_dev.json sha256 e46a44f79700923f9f1c0188732a859b0064f94a6c2bca16122a8e9f9845587f). Bai loi: chay lai dung mot lan, van loi thi ghi khong cham duoc. 12 luat va prompt b3 chua duoc chuyen gia duyet. Khong co Sonnet vi sai so dev 0.72 va chi phi cao.",
+ "files": {
+  "__init__.py": "fdcfedde88e17514958289cd7fc42d39a5fffd85e7d9fb9ecd26b753f31ca26a",
+  "data.py": "2f5c071c2f4889a9759021682eb146b836e6381e7f31b666de0083e475e831ee",
+  "graph.py": "10b350ed26ca29e22f97ebc7b5de183f4302c11a54c600c83bcba637b3874ccc",
+  "llm.py": "8c04bb26f846249b0624f9a61f80eac64e687b406bfd2ab6956e9342ef312e36",
+  "prompts.py": "1aaa463649ac59986c5ffff1810108bac965a21cc9874cb4902eacaed4312703",
+  "rules.py": "586d0a753920dbf4c31c8b2bd6dcb120d54b24e23b1aed6ff3055c56f5d36a2c",
+  "systems.py": "65006a96d28939890d0fc804c590ed32270222b9660aa670f987d4f1125b2545",
+  "eap_rubric_kus.json": "6487ff62eb641fd31f7b2c055a29fb445ca3357d465729695be1353cef9602b4",
+  "eap_shacl_shapes.ttl": "e97500688e65ec6ef7308bb277aa165bd7be080f6f09b9f8a0ed24ec0f730774",
+  "hoc_r3.py": "845eab7c70de99b15481308caa05df8973e7eeb9cc3886ed2ba5a7fbbb4a11f2",
+  "r3_weights.json": "fb30e7788fe3c35ce79a553c4c481b66ab0e0f33ad15700f4a626cb504c9d13d",
+  "prompts/b3": "4e8e4a85386ba0cd26a2f38958b1c34bb4c225cb521b402cb2be1ba021041d88"
+ },
+ "prompt": "b3",
+ "models": {
+  "deepseek": {
+   "group": "main",
+   "provider": "openai",
+   "model": "deepseek-ai/DeepSeek-V4.1-Flash",
+   "base_url": "https://api.deepinfra.com/v1/openai",
+   "key": "DEEPINFRA_API_KEY",
+   "price": [
+    0.14,
+    0.42
+   ],
+   "temperature": true,
+   "seed": true,
+   "extra": {
+    "reasoning_effort": "none"
+   },
+   "headers": {
+    "X-Data-Retention": "zero"
+   },
+   "max_param": "max_tokens"
+  },
+  "gemma": {
+   "group": "main",
+   "provider": "openai",
+   "model": "google/gemma-4-31B-it",
+   "base_url": "https://api.deepinfra.com/v1/openai",
+   "key": "DEEPINFRA_API_KEY",
+   "price": [
+    0.2,
+    0.4
+   ],
+   "temperature": true,
+   "seed": true,
+   "extra": {},
+   "headers": {
+    "X-Data-Retention": "zero"
+   },
+   "max_param": "max_tokens"
+  },
+  "glm": {
+   "group": "main",
+   "provider": "openai",
+   "model": "zai-org/GLM-5.2",
+   "base_url": "https://api.deepinfra.com/v1/openai",
+   "key": "DEEPINFRA_API_KEY",
+   "price": [
+    0.5625,
+    1.8
+   ],
+   "temperature": true,
+   "seed": true,
+   "extra": {
+    "reasoning_effort": "none"
+   },
+   "headers": {
+    "X-Data-Retention": "zero"
+   },
+   "max_param": "max_tokens"
+  }
+ },
+ "offsets": {
+  "gemma": {
+   "n_dev": 30,
+   "bias": -0.225,
+   "ci_95": [
+    -0.4434,
+    -0.0066
+   ],
+   "offset": -0.25,
+   "trait_bias": {
+    "TR": 0.0667,
+    "CC": 0.1333,
+    "LR": -0.5667,
+    "GRA": -0.5333
+   }
+  },
+  "deepseek": {
+   "n_dev": 30,
+   "bias": -0.3167,
+   "ci_95": [
+    -0.5568,
+    -0.0766
+   ],
+   "offset": -0.25,
+   "trait_bias": {
+    "TR": -0.0667,
+    "CC": 0.1,
+    "LR": -0.7667,
+    "GRA": -0.5333
+   }
+  },
+  "glm": {
+   "n_dev": 30,
+   "bias": -0.4,
+   "ci_95": [
+    -0.6321,
+    -0.1679
+   ],
+   "offset": -0.5,
+   "trait_bias": {
+    "TR": 0.0,
+    "CC": -0.0667,
+    "LR": -0.8333,
+    "GRA": -0.7
+   }
+  }
+ }
+}

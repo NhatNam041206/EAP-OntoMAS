@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+>
+  <rdf:Description rdf:about="https://example.org/eap-onto#RubricKnowledgeUnit">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>RubricKnowledgeUnit</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/eap-onto#frequentGrammarErrorFlag">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/eap-onto#narrowRepetitiveLexisFlag">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/eap-onto#addressesPart">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/eap-onto#EvidenceSpan"/>
+    <rdfs:range rdf:resource="https://example.org/eap-onto#PromptPart"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/eap-onto#EvidenceAuditCard">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>EvidenceAuditCard</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/prov#Entity"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/eap-onto#respondsTo">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/eap-onto#EssaySubmission"/>
+    <rdfs:range rdf:resource="https://example.org/eap-onto#ExamPrompt"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/eap-onto#GRAAssessment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>GRAAssessment</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://example.org/eap-onto#CriterionAssessment"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/eap-onto#hasParagraph">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/eap-onto#EssaySubmission"/>
+    <rdfs:range rdf:resource="https://example.org/eap-onto#BodyParagraph"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/eap-onto#PromptPart">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>PromptPart</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/ns/prov#Entity">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Entity</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/eap-onto#BodyParagraph">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>BodyParagraph</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/eap-onto#inParagraph">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/eap-onto#EvidenceSpan"/>
+    <rdfs:range rdf:resource="https://example.org/eap-onto#BodyParagraph"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/eap-onto#DescriptorViolation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>DescriptorViolation</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/eap-onto#LexicalSpan">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>LexicalSpan</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://example.org/eap-onto#EvidenceSpan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/eap-onto#supports">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/eap-onto#EvidenceSpan"/>
+    <rdfs:range rdf:resource="https://example.org/eap-onto#CriterionAssessment"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/eap-onto#provisionalBand">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/eap-onto#EssaySubmission">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>EssaySubmission</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/prov#Entity"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/eap-onto#CriterionAssessment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>CriterionAssessment</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/prov#Entity"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/eap-onto#isUnextendedSingleClaim">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/eap-onto#denseLexicalErrorFlag">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/eap-onto#LRAssessment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>LRAssessment</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://example.org/eap-onto#CriterionAssessment"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/ns/prov#Agent">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Agent</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/eap-onto#violates">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/eap-onto#DescriptorViolation"/>
+    <rdfs:range rdf:resource="https://example.org/eap-onto#RubricKnowledgeUnit"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/eap-onto#GrammaticalSpan">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>GrammaticalSpan</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://example.org/eap-onto#EvidenceSpan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/eap-onto#endChar">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/eap-onto#CCAssessment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>CCAssessment</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://example.org/eap-onto#CriterionAssessment"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/eap-onto#mechanicalLinkerFlag">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/eap-onto#stanceClear">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/eap-onto#startChar">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/eap-onto#verifiedSpanCount">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/eap-onto#faultyPunctuationFlag">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/eap-onto#hasPart">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+    <rdfs:domain rdf:resource="https://example.org/eap-onto#ExamPrompt"/>
+    <rdfs:range rdf:resource="https://example.org/eap-onto#PromptPart"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/eap-onto#SupportingClaim">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>SupportingClaim</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://example.org/eap-onto#EvidenceSpan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/eap-onto#CohesiveTie">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>CohesiveTie</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://example.org/eap-onto#EvidenceSpan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/eap-onto#allPartsCovered">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/eap-onto#TRAssessment">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>TRAssessment</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://example.org/eap-onto#CriterionAssessment"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/eap-onto#EvidenceSpan">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>EvidenceSpan</rdfs:label>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/prov#Entity"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/eap-onto#quoteSha256">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/eap-onto#paragraphCount">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/eap-onto#CentralTopicNode">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>CentralTopicNode</rdfs:label>
+    <rdfs:subClassOf rdf:resource="https://example.org/eap-onto#EvidenceSpan"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/ns/prov#Activity">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>Activity</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/eap-onto#exactMatch">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/eap-onto#wordCount">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
+    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/eap-onto#ExamPrompt">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:label>ExamPrompt</rdfs:label>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://example.org/eap-onto#">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+  </rdf:Description>
+</rdf:RDF>

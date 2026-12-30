@@ -1,0 +1,41 @@
+{
+ "thu_a": {
+  "group": "test",
+  "provider": "anthropic",
+  "model": "model-thu-a",
+  "base_url": null,
+  "key": "ANTHROPIC_API_KEY",
+  "price": [
+   0.1,
+   0.5
+  ],
+  "temperature": false,
+  "seed": false,
+  "extra": {
+   "thinking": {
+    "type": "disabled"
+   }
+  }
+ },
+ "thu_g": {
+  "group": "test",
+  "provider": "openai",
+  "model": "model-thu-g",
+  "base_url": "https://generativelanguage.googleapis.com/v1beta/openai/",
+  "key": "GEMINI_API_KEY",
+  "price": [
+   1.5,
+   7.5
+  ],
+  "temperature": false,
+  "seed": false,
+  "extra": {
+   "reasoning_effort": "low"
+  },
+  "headers": {
+   "X-Data-Retention": "zero"
+  },
+  "max_param": "max_tokens",
+  "max_tokens": 8192
+ }
+}

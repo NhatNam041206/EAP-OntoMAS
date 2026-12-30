@@ -1,0 +1,11 @@
+openai>=3
+anthropic>=2
+rdflib>=7
+pyshacl>=0.26
+numpy>=2
+pandas>=2
+scipy>=1.12
+patsy>=1
+matplotlib>=3.8
+pytest>=8
+langfuse>=5

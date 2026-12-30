@@ -221,3 +221,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# OntoMAS: key, bai viet va ket qua khong dua len repo
+ontomas-run/out/
+.env*
+!.env.example
+ontomas-web/state/
+ontomas-web/config.json
+corpus*.jsonl
+cache_*.jsonl
+spans_*.json
+audit_cards_*.json
+EAP_OntoMAS_IELTS/
